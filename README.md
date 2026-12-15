@@ -1,10 +1,10 @@
-\<h1 align="center">Hi 👋, I'm Chippalapally Vardhan\</h1>
+<h1 align="center">Hi 👋, I'm Chippalapally Vardhan</h1>
 
-\<h3 align="center">Computer Science Graduate | Aspiring Software Developer | Data Analytics Enthusiast\</h3>
+<h3 align="center">Computer Science Graduate | Aspiring Software Developer | Data Analytics Enthusiast</h3>
 
-\<p align="center">
-&#x20; \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1000&color=888888&center=true&vCenter=true&width=600&lines=Computer+Vision+%26+Deep+Learning;Python+%7C+SQL+%7C+Data+Analytics;Building+AI-Powered+Applications;Exploring+Software+Development;Code.+Learn.+Build.+Repeat](https://readme-typing-svg.demolab.com?font=Fira+Code\&size=18\&pause=1000\&color=888888\&center=true\&vCenter=true\&width=600\&lines=Computer+Vision+%26+Deep+Learning;Python+%7C+SQL+%7C+Data+Analytics;Building+AI-Powered+Applications;Exploring+Software+Development;Code.+Learn.+Build.+Repeat)." alt="Typing SVG">
-\</p>
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1000&color=888888&center=true&vCenter=true&width=600&lines=Computer+Vision+%26+Deep+Learning;Python+%7C+SQL+%7C+Data+Analytics;Building+AI-Powered+Applications;Exploring+Software+Development;Code.+Learn.+Build.+Repeat." alt="Typing SVG">
+</p>
 
 ---
 
@@ -14,7 +14,7 @@
 - 📍 Hyderabad, Telangana, India.
 - 🔥 Developed a real-time Fire and Smoke Detection system using Computer Vision.
 - 📊 Interested in Data Analytics, Machine Learning and Artificial Intelligence.
-- 🌐 Experienced in building full-stack web applications.
+- 🌐 Interested in building full-stack web applications.
 - 🎨 Exploring Generative AI and AI-powered applications.
 - 💡 Currently strengthening Python, SQL and Data Analytics skills.
 - 🤝 Open to opportunities in Software Development, Data Analytics and IT Operations.
@@ -25,41 +25,50 @@
 
 ### Programming Languages
 
-
-
-
-
-\
-
+<p>
+  <img src="https://img.shields.io/badge/Python-333333?style=flat-square&logo=python&logoColor=white" alt="Python">
+  <img src="https://img.shields.io/badge/Java-333333?style=flat-square&logo=openjdk&logoColor=white" alt="Java">
+  <img src="https://img.shields.io/badge/JavaScript-333333?style=flat-square&logo=javascript&logoColor=white" alt="JavaScript">
+  <img src="https://img.shields.io/badge/SQL-333333?style=flat-square&logo=mysql&logoColor=white" alt="SQL">
+  <img src="https://img.shields.io/badge/C-333333?style=flat-square&logo=c&logoColor=white" alt="C">
+  <img src="https://img.shields.io/badge/PHP-333333?style=flat-square&logo=php&logoColor=white" alt="PHP">
+</p>
 
 ### Web Development
 
-
-
-\
-
+<p>
+  <img src="https://img.shields.io/badge/HTML5-333333?style=flat-square&logo=html5&logoColor=white" alt="HTML5">
+  <img src="https://img.shields.io/badge/CSS3-333333?style=flat-square&logo=css3&logoColor=white" alt="CSS3">
+  <img src="https://img.shields.io/badge/JavaScript-333333?style=flat-square&logo=javascript&logoColor=white" alt="JavaScript">
+  <img src="https://img.shields.io/badge/Next.js-333333?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js">
+  <img src="https://img.shields.io/badge/TypeScript-333333?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript">
+</p>
 
 ### AI, Machine Learning & Data Analytics
 
-
-
-
-\
-
+<p>
+  <img src="https://img.shields.io/badge/OpenCV-333333?style=flat-square&logo=opencv&logoColor=white" alt="OpenCV">
+  <img src="https://img.shields.io/badge/Deep_Learning-333333?style=flat-square&logo=tensorflow&logoColor=white" alt="Deep Learning">
+  <img src="https://img.shields.io/badge/Power_BI-333333?style=flat-square&logo=powerbi&logoColor=white" alt="Power BI">
+  <img src="https://img.shields.io/badge/Tableau-333333?style=flat-square&logo=tableau&logoColor=white" alt="Tableau">
+  <img src="https://img.shields.io/badge/Excel-333333?style=flat-square&logo=microsoftexcel&logoColor=white" alt="Excel">
+</p>
 
 ### Tools & Technologies
 
-
-
-
-\
-
+<p>
+  <img src="https://img.shields.io/badge/Git-333333?style=flat-square&logo=git&logoColor=white" alt="Git">
+  <img src="https://img.shields.io/badge/GitHub-333333?style=flat-square&logo=github&logoColor=white" alt="GitHub">
+  <img src="https://img.shields.io/badge/MySQL-333333?style=flat-square&logo=mysql&logoColor=white" alt="MySQL">
+  <img src="https://img.shields.io/badge/Postman-333333?style=flat-square&logo=postman&logoColor=white" alt="Postman">
+  <img src="https://img.shields.io/badge/Google_Colab-333333?style=flat-square&logo=googlecolab&logoColor=white" alt="Google Colab">
+</p>
 
 ---
 
 ## 🚀 Featured Projects
 
-### 1. 🔥 Fire and Smoke Detection System
+### 🔥 Fire and Smoke Detection System
 
 Real-time fire and smoke detection using computer vision and deep learning.
 
@@ -71,7 +80,7 @@ Real-time fire and smoke detection using computer vision and deep learning.
 
 ---
 
-### 2. 🏠 AI-Powered Interior Design Generation
+### 🏠 AI-Powered Interior Design Generation
 
 An AI-powered application that generates interior design concepts using generative models.
 
@@ -85,7 +94,7 @@ An AI-powered application that generates interior design concepts using generati
 
 ---
 
-### 3. 📚 Online Book Store
+### 📚 Online Book Store
 
 A full-stack e-commerce application for browsing and purchasing books.
 
@@ -97,7 +106,7 @@ A full-stack e-commerce application for browsing and purchasing books.
 
 ---
 
-### 4. 🎨 AI-Powered Image Generation
+### 🎨 AI-Powered Image Generation
 
 An AI application that generates images from text prompts.
 
@@ -121,12 +130,20 @@ An AI application that generates images from text prompts.
 
 ## 🌐 Connect With Me
 
-\<p align="center">   \<a href="[https://www.linkedin.com/in/vardhan-ch-8ab908353/](https://www.linkedin.com/in/vardhan-ch-8ab908353/)">     \<img src="[https://img.shields.io/badge/LinkedIn-333333?style=flat-square&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-333333?style=flat-square\&logo=linkedin\&logoColor=white)">   \</a>   \<a href="mailto\:chippalapallyvardhan\@gmail.com">     \<img src="[https://img.shields.io/badge/Gmail-333333?style=flat-square&logo=gmail&logoColor=white](https://img.shields.io/badge/Gmail-333333?style=flat-square\&logo=gmail\&logoColor=white)">   \</a>   \<a href="[https://github.com/Vardhan2331](https://github.com/Vardhan2331)">     \<img src="[https://img.shields.io/badge/GitHub-333333?style=flat-square&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-333333?style=flat-square\&logo=github\&logoColor=white)">   \</a> \</p>
+<p align="center">
+  <a href="https://www.linkedin.com/in/vardhan-ch-8ab908353/">
+    <img src="https://img.shields.io/badge/LinkedIn-333333?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn">
+  </a>
+  <a href="mailto:chippalapallyvardhan@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-333333?style=flat-square&logo=gmail&logoColor=white" alt="Gmail">
+  </a>
+  <a href="https://github.com/Vardhan2331">
+    <img src="https://img.shields.io/badge/GitHub-333333?style=flat-square&logo=github&logoColor=white" alt="GitHub">
+  </a>
+</p>
 
 ---
 
-\<h3 align="center">Code. Learn. Build. Repeat.\</h3>
+<h3 align="center">Code. Learn. Build. Repeat.</h3>
 
-\<p align="center">
-&#x20; Thanks for visiting my GitHub profile!
-\</p>
+<p align="center">Thanks for visiting my GitHub profile!</p>
